@@ -23,6 +23,8 @@ uv sync
 
 ## Usage
 
+### Q&A pairs (`extract-qa`)
+
 ```bash
 uv run extract-qa <input.html> <output.md>
 ```
@@ -33,10 +35,19 @@ Optionally truncate answers to a fixed character length:
 uv run extract-qa <input.html> <output.md> --truncate 200
 ```
 
+### Comments and spaces items (`extract-content`)
+
+```bash
+uv run extract-content <input.html> <output.md>
+```
+
+Extracts Question Comments, Post Comments, and Spaces Items into a single Markdown file grouped by type. The input file is the content export HTML from the Quora data archive (filename may vary).
+
 ### Example
 
 ```bash
-uv run extract-qa index1.html answers.md
+uv run extract-qa index.html answers.md
+uv run extract-content content.html content.md
 ```
 
 ## Output format
